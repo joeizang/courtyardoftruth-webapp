@@ -10,7 +10,7 @@ export function Footer() {
           <div className="space-y-4">
             <div className="flex items-center space-x-2">
               <Church className="w-6 h-6 text-primary" />
-              <span className="font-serif font-bold text-lg text-primary">Grace Community</span>
+              <span className="font-serif font-bold text-lg text-primary">Courtyard of Truth</span>
             </div>
             <p className="text-muted-foreground leading-relaxed">
               A welcoming community where faith, hope, and love come together. Join us as we grow in God's grace and
